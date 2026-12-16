@@ -8,7 +8,7 @@ Målet med listen er å få oversikt over repoer som skal
 - flyttes / forvaltes et annet sted
 - slettes
 
-| IG | Aktiv | Virksomhet | Redaktør(er) | Kommentar | Aksjon |
+| IG | Aktiv | Virksomhet | Ansvarlig | Kommentar | Aksjon |
 |----|-------|------------|--------------|-----------|--------|
 | best-practice | Ja | HL7 Norge | Thomas, Espen | | ingen | 
 | Norwegian-FHIR-Hackathon-2026-hprescription-cdshooks | Ja | HL7 Norge | Ádám | priv | ingen | 
@@ -44,6 +44,6 @@ Målet med listen er å få oversikt over repoer som skal
 | basisprofiler-r2 | Nei | HL7 Norge | ? | ? | Låse? | 
 | Grunndata-profiles | ? 5 år | HL7 Norge | Thomas | Brukes i no-basis? | ? | 
 | hnvitalsigns | Nei | HL7 Norge / Helse Nord | lnystad | fork, passiv | arkiveres/slettes? | 
-| SAFEST | Nei | FHI | stinejohans1 | utdatert, ingen aktivitet | arkiveres, priv? | 
+| SAFEST | Nei | FHI | Ádám/DMP | arkivert, satt til privat | slettes | 
 | Nordics-on-FHIR | Nei | HL7 Norge | Thomas, Espen | Ikke lengre forvaltet | Slette? | 
 | basisprofiler-r3 | Nei | HL7 Norge | Thomas, Espen | Ikke lengre forvaltet | Ingen?. Låse? | 
